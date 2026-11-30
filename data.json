@@ -31,6 +31,14 @@
       "link": "https://www.youtube.com/@clubinhodoceubr",
       "cor": "vermelho",
       "ordem": 7
+    },
+    {
+      "id": "cmx3c8wmki8d",
+      "nome": "Janine - Instagram",
+      "colab": "Janine",
+      "link": "https://www.instagram.com/janinebarrosoliveira/",
+      "cor": "roxo",
+      "ordem": 8
     }
   ],
   "posts": [
@@ -405,5 +413,5 @@
       "criado": 1796046631258
     }
   ],
-  "atualizado": "2026-11-30T14:02:08.546Z"
+  "atualizado": "2026-11-30T14:03:19.093Z"
 }
